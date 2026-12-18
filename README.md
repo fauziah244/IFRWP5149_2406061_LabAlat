@@ -1,4 +1,5 @@
 👋 Hi, I'm 2406061 Fauziah Zaenudin
+
 📚 Praktikum Analisis Desain Berorientasi Objek
 
 Selamat datang di repository praktikum Analisis Desain Berorientasi Objek.
@@ -6,7 +7,9 @@ Selamat datang di repository praktikum Analisis Desain Berorientasi Objek.
 Repository ini dibuat sebagai tempat dokumentasi seluruh kegiatan praktikum, tugas, dan hasil pembelajaran selama mengikuti mata kuliah Analisis Desain Berorientasi Objek.
 
 👩‍🎓 About Me
+
 Nama: Fauziah Zaenudin
+
 NIM: 2406061
 
 Mata Kuliah: Praktikum Analisis Desain Berorientasi Objek
