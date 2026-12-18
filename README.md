@@ -8,18 +8,22 @@ Repository ini dibuat sebagai tempat dokumentasi seluruh kegiatan praktikum, tug
 👩‍🎓 About Me
 Nama: Fauziah Zaenudin
 NIM: 2406061
+
 Mata Kuliah: Praktikum Analisis Desain Berorientasi Objek
+
 🌱 What I'm Learning
-Memahami konsep Analisis dan Desain Berorientasi Objek.
-Mempelajari konsep Object-Oriented Programming (OOP).
-Memahami pemodelan dan perancangan sistem.
-Mempelajari UML (Unified Modeling Language).
-Mengimplementasikan konsep berorientasi objek dalam pemrograman.
+- Memahami konsep Analisis dan Desain Berorientasi Objek.
+- Mempelajari konsep Object-Oriented Programming (OOP).
+- Memahami pemodelan dan perancangan sistem.
+- Mempelajari UML (Unified Modeling Language).
+- Mengimplementasikan konsep berorientasi objek dalam pemrograman.
+
 🛠️ Tools & Technologies
-Visual Studio Code
-Git & GitHub
-UML
-Bahasa Pemrograman sesuai kebutuhan praktikum
+- Visual Studio Code
+- Git & GitHub
+- UML
+- Bahasa Pemrograman sesuai kebutuhan praktikum
+
 📂 Repository Contents
 
 Repository ini berisi kumpulan materi, latihan, tugas, dan dokumentasi praktikum dari awal hingga akhir perkuliahan.
